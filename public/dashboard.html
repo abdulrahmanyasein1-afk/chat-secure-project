@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard Chat</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="chat-container">
+    <!-- ✅ قائمة المستخدمين -->
+    <div class="users-list">
+      <h3>🟢 Users</h3>
+      <div class="users" id="usersList">
+        <div class="user-item">There are no users currently.</div>
+      </div>
+    </div>
+
+    <!-- ✅ منطقة الشات -->
+    <div class="chat-page">
+      <div class="topbar">
+        <div class="title" id="chatTitle">💬 Public chat</div>
+        <div class="actions">
+          <span id="currentUser" class="username"></span>
+          <button class="btn-logout" id="logoutBtn">Log Out</button>
+        </div>
+      </div>
+
+      <div class="chat-box" id="chatBox"></div>
+
+      <div class="composer">
+        <input type="text" id="messageInput" placeholder="Typing a message ..." />
+        <button id="sendBtn">➤</button>
+      </div>
+    </div>
+  </div>
+
+      <!-- 🧠 Socket.io -->
+  <script src="/socket.io/socket.io.js"></script>
+
+  <!-- ✅ ربط سكربتات الفرونت -->
+<script src="/socket.io/socket.io.js"></script>
+<script src="/js/crypto.js"></script>
+<script src="/js/chat.js"></script>
+
+  
+</body>
+</html>
